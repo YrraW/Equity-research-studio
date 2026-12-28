@@ -133,7 +133,7 @@ window.EquityApp = window.EquityApp || {};
   function wRun(text, opts) {
     if (!text) return '';
     const o = opts || {};
-    let rPr = '<w:rPr><w:rFonts w:ascii="Georgia" w:hAnsi="Georgia"/>';
+    let rPr = '<w:rPr><w:rFonts w:ascii="Lusitana" w:hAnsi="Lusitana" w:cs="Lusitana"/>';
     if (o.bold) rPr += '<w:b/>';
     if (o.italic) rPr += '<w:i/>';
     if (o.size) rPr += `<w:sz w:val="${o.size}"/>`;
