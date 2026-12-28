@@ -109,12 +109,7 @@ window.EquityApp = window.EquityApp || {};
           <option value="H3">Heading 3</option>
           <option value="BLOCKQUOTE">Callout Quote</option>
         </select>
-        <select class="select-sm" data-doc-font="1" title="Font Family" style="padding:3px 6px;font-size:12px">
-          <option value="Georgia">Georgia</option>
-          <option value="Times New Roman">Times New Roman</option>
-          <option value="Garamond">Garamond</option>
-          <option value="Arial">Arial</option>
-        </select>
+        <span class="badge-pill" title="House Report Font (Locked)" style="font-family:'Lusitana',Georgia,serif;font-size:12px;padding:3px 9px">Lusitana</span>
         <span class="tb-sep"></span>
         <button type="button" class="tb-btn" data-doc-cmd="bold" title="Bold (Ctrl+B)"><strong>B</strong></button>
         <button type="button" class="tb-btn" data-doc-cmd="italic" title="Italic (Ctrl+I)"><em>I</em></button>
@@ -174,7 +169,7 @@ window.EquityApp = window.EquityApp || {};
     if (fontSel) {
       fontSel.addEventListener('change', () => {
         editorEl.focus();
-        document.execCommand('fontName', false, fontSel.value);
+        document.execCommand('fontName', false, 'Lusitana');
         if (typeof onChange === 'function') onChange(editorEl.innerHTML);
       });
     }
@@ -268,12 +263,19 @@ window.EquityApp = window.EquityApp || {};
   App.renderReportCoverHtml = function (issue, isPrint) {
     const cov = issue.reportCover || {};
     const settings = (App.state && App.state.settings) || {};
+    const op = cov.overlayOpacity !== undefined ? Number(cov.overlayOpacity) : 0.62;
+    const pos = cov.bgPosition || 'top';
     const bgStyle = cov.bgImage
-      ? `background-image: linear-gradient(180deg, rgba(10,16,30,0.18) 0%, rgba(8,13,24,0.62) 58%, rgba(0,0,0,0.95) 100%), url('${cov.bgImage}');`
+      ? `background-image: linear-gradient(180deg, rgba(10,16,30,${Math.max(0.05, op * 0.28).toFixed(2)}) 0%, rgba(8,13,24,${op.toFixed(
+          2
+        )}) 56%, rgba(0,0,0,${Math.min(0.98, op + 0.34).toFixed(2)}) 100%), url('${cov.bgImage}'); background-size: cover; background-position: center ${pos};`
       : `background: radial-gradient(circle at 75% 22%, #294578 0%, #14223d 52%, #090e1a 100%);`;
-    const logoHtml = settings.logoDataUrl
-      ? `<div class="er-cover-logo"><img src="${settings.logoDataUrl}" alt="Logo" /></div>`
-      : `<div class="er-cover-logo">${App.escapeHtml(settings.crestText || 'JR')}</div>`;
+    const showLogo = cov.showLogo !== undefined ? cov.showLogo : true;
+    const logoHtml = showLogo
+      ? settings.logoDataUrl
+        ? `<div class="er-cover-logo"><img src="${settings.logoDataUrl}" alt="Logo" /></div>`
+        : `<div class="er-cover-logo">${App.escapeHtml(settings.crestText || 'JR')}</div>`
+      : '';
 
     return `
       <div class="${isPrint ? 'print-cover-page' : 'er-cover-card'} cover-report" style="${bgStyle}">
@@ -287,10 +289,26 @@ window.EquityApp = window.EquityApp || {};
 
   App.renderTechnicalsCoverHtml = function (issue, isPrint) {
     const cov = issue.technicalsCover || {};
+    const settings = (App.state && App.state.settings) || {};
+    const op = cov.overlayOpacity !== undefined ? Number(cov.overlayOpacity) : 0.72;
+    const pos = cov.bgPosition || 'center';
+    const bgStyle = cov.bgImage
+      ? `background-color:${App.escapeHtml(cov.bgColor || '#171717')}; background-image: linear-gradient(180deg, rgba(16,16,16,${op.toFixed(
+          2
+        )}) 0%, rgba(12,12,12,${Math.min(0.96, op + 0.14).toFixed(2)}) 100%), url('${
+          cov.bgImage
+        }'); background-size: cover; background-position: center ${pos};`
+      : `background:${App.escapeHtml(cov.bgColor || '#171717')};`;
+    const showLogo = Boolean(cov.showLogo);
+    const logoHtml = showLogo
+      ? settings.logoDataUrl
+        ? `<div class="er-cover-logo"><img src="${settings.logoDataUrl}" alt="Logo" /></div>`
+        : `<div class="er-cover-logo">${App.escapeHtml(settings.crestText || 'JR')}</div>`
+      : '';
+
     return `
-      <div class="${isPrint ? 'print-cover-page' : 'er-cover-card'} cover-technicals" style="background:${App.escapeHtml(
-        cov.bgColor || '#171717'
-      )}">
+      <div class="${isPrint ? 'print-cover-page' : 'er-cover-card'} cover-technicals" style="${bgStyle}">
+        ${logoHtml}
         <div class="er-cover-kicker">${App.escapeHtml(cov.kicker || issue.period || 'September 2026')}</div>
         <div class="er-cover-title">${App.escapeHtml(cov.title || 'Technical Projections')}</div>
         <div class="er-cover-disclaimer">${App.escapeHtml(
