@@ -11,6 +11,7 @@ window.EquityApp = window.EquityApp || {};
     projects: 'Research Issues',
     report: 'Equity Report Docs',
     technicals: 'Technicals Builder',
+    cover: 'Cover Designer',
     graphs: 'Graph & Table Builder',
     news: 'News Desk & Summary',
     glossary: 'Glossary Bank'
@@ -94,6 +95,9 @@ window.EquityApp = window.EquityApp || {};
         break;
       case 'technicals':
         App.renderTechnicalsBuilder(mount);
+        break;
+      case 'cover':
+        App.renderCoverDesigner(mount);
         break;
       case 'graphs':
         App.renderGraphBuilder(mount);
