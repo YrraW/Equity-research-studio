@@ -521,16 +521,21 @@ window.EquityApp = window.EquityApp || {};
 
     document.getElementById('btnGhCancel').onclick = App.closeModal;
     document.getElementById('btnGhPullNow').onclick = async () => {
-      App.saveGitHubSyncConfig(readFormCfg());
+      const next = readFormCfg();
+      if (next.owner && next.repo) next.enabled = true;
+      App.saveGitHubSyncConfig(next);
       await App.pullFromGitHub({ silent: false });
     };
     document.getElementById('btnGhPushNow').onclick = async () => {
-      App.saveGitHubSyncConfig(readFormCfg());
+      const next = readFormCfg();
+      if (next.owner && next.repo) next.enabled = true;
+      App.saveGitHubSyncConfig(next);
       await App.pushToGitHub({ silent: false });
     };
     document.getElementById('ghSyncForm').onsubmit = async (e) => {
       e.preventDefault();
       const next = readFormCfg();
+      if (next.owner && next.repo && next.token) next.enabled = true;
       App.saveGitHubSyncConfig(next);
       App.closeModal();
       if (next.enabled && next.owner && next.repo) {
