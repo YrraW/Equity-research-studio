@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T17:19:53.569Z",
+  "syncedAt": "2026-12-28T17:23:40.420Z",
   "syncedBy": "Analyst",
   "activeIssueId": "issue_my7i5z2b_8w05t",
   "branding": {
@@ -21,7 +21,8 @@
         "title": "Test",
         "subtitle": "Jayabaya Research Group",
         "bgImage": "",
-        "accentColor": "#1f335c"
+        "accentColor": "#1f335c",
+        "overlayOpacity": 0.28
       },
       "technicalsCover": {
         "kicker": "December 2026",
@@ -86,7 +87,7 @@
       ],
       "charts": [],
       "newsItems": [],
-      "updatedAt": "2026-12-28T16:39:54.688Z"
+      "updatedAt": "2026-12-28T17:23:36.091Z"
     },
     {
       "id": "issue_sep_2026",
