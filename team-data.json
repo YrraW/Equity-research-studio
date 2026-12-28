@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T16:39:26.479Z",
-  "syncedBy": "Anal yeast",
+  "syncedAt": "2026-12-28T16:41:30.531Z",
+  "syncedBy": "Analyst",
   "activeIssueId": "issue_my7i5z2b_8w05t",
   "branding": {
     "researchGroup": "Jayabaya Research Group",
@@ -36,7 +36,7 @@
           "id": "rsec_my7i5z2b_q1pxg",
           "title": "General News",
           "pageHint": 1,
-          "htmlContent": "<h1>General News</h1><p>Use the <strong>News Desk &amp; Summary</strong> builder to paste articles, generate summaries, and push them here with one click. cjchgmc mg</p>"
+          "htmlContent": "<h1>General News</h1><p>Use the <strong>News Desk &amp; Summary</strong> builder to paste articles, generate summaries, and push them here with one click.</p>"
         },
         {
           "id": "rsec_my7i5z2b_ns8k0",
@@ -86,7 +86,7 @@
       ],
       "charts": [],
       "newsItems": [],
-      "updatedAt": "2026-12-28T16:39:25.503Z"
+      "updatedAt": "2026-12-28T16:41:25.730Z"
     },
     {
       "id": "issue_sep_2026",
