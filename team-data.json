@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T17:23:40.420Z",
+  "syncedAt": "2026-12-28T17:27:40.606Z",
   "syncedBy": "Analyst",
   "activeIssueId": "issue_my7i5z2b_8w05t",
   "branding": {
@@ -86,8 +86,30 @@
         }
       ],
       "charts": [],
-      "newsItems": [],
-      "updatedAt": "2026-12-28T17:23:36.091Z"
+      "newsItems": [
+        {
+          "id": "news_my7jvir8_6o0no",
+          "headline": "New News Story",
+          "category": "General News",
+          "sourcesLabel": "Bloomberg",
+          "date": "Dec 2026",
+          "showTerminalCard": false,
+          "imageDataUrl": "",
+          "imageCaption": "",
+          "rawSources": [
+            {
+              "id": "src_my7jvir9_7mmy3",
+              "sourceName": "Bloomberg",
+              "url": "",
+              "rawText": "",
+              "fileName": ""
+            }
+          ],
+          "bullets": [],
+          "summaryHtml": "<p>Upload a news document or paste raw article text on the right, then click <strong>Summarize News</strong>. You can edit every word here.</p>"
+        }
+      ],
+      "updatedAt": "2026-12-28T17:27:36.117Z"
     },
     {
       "id": "issue_sep_2026",
