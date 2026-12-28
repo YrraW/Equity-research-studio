@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-19T11:19:50.464Z",
+  "syncedAt": "2026-12-28T16:40:10.881Z",
   "syncedBy": "Analyst",
-  "activeIssueId": "issue_sep_2026",
+  "activeIssueId": "issue_my7i5z2b_8w05t",
   "branding": {
     "researchGroup": "Jayabaya Research Group",
     "brandTitle": "EquityCraft",
@@ -11,6 +11,83 @@
     "disclaimer": "Created for educational purposes and Not Financial Advice"
   },
   "issues": [
+    {
+      "id": "issue_my7i5z2b_8w05t",
+      "title": "Test",
+      "period": "December 2026",
+      "createdAt": "2026-12-28T16:39:44.579Z",
+      "reportCover": {
+        "kicker": "Equity Research",
+        "title": "Test",
+        "subtitle": "Jayabaya Research Group",
+        "bgImage": "",
+        "accentColor": "#1f335c"
+      },
+      "technicalsCover": {
+        "kicker": "December 2026",
+        "title": "Technical Projections",
+        "disclaimer": "Created for educational purposes and Not Financial Advice",
+        "bgColor": "#171717"
+      },
+      "reportGoogleDocUrl": "",
+      "technicalsGoogleDocUrl": "",
+      "reportSections": [
+        {
+          "id": "rsec_my7i5z2b_q1pxg",
+          "title": "General News",
+          "pageHint": 1,
+          "htmlContent": "<h1>General News</h1><p>Use the <strong>News Desk &amp; Summary</strong> builder to paste articles, generate summaries, and push them here with one click.</p>"
+        },
+        {
+          "id": "rsec_my7i5z2b_ns8k0",
+          "title": "US Macroeconomics Data",
+          "pageHint": 3,
+          "htmlContent": "<h1>US Macroeconomics Data</h1><p>Insert your macro data table and charts from the <strong>Graph &amp; Table Builder</strong> using the toolbar above.</p>"
+        },
+        {
+          "id": "rsec_my7i5z2b_rcnbp",
+          "title": "Inflation (PPI / PCE / CPI)",
+          "pageHint": 5,
+          "htmlContent": "<h1>PPI / PCE / CPI</h1><p>Add inflation commentary and Actual vs. Forecast combo charts here.</p>"
+        },
+        {
+          "id": "rsec_my7i5z2b_dcy5o",
+          "title": "Labour Market",
+          "pageHint": 7,
+          "htmlContent": "<h1>Labour Market</h1><p>Analyze ADP Employment Change, Unemployment Rate, and JOLTS Job Openings here.</p>"
+        },
+        {
+          "id": "rsec_my7i5z2b_qnx3t",
+          "title": "The Fed",
+          "pageHint": 9,
+          "htmlContent": "<h1>The Fed</h1><p>Add Federal Reserve dot plot, implied rate path, and forward curve analysis here.</p>"
+        }
+      ],
+      "technicalsAssets": [
+        {
+          "id": "tasset_my7i5z2b_ljfa5",
+          "name": "S&P 500",
+          "ticker": "SPX",
+          "timeframe": "1D",
+          "bias": "Bullish",
+          "support": "",
+          "resistance": "",
+          "target": "",
+          "figureNumber": "Figure 3.1",
+          "figureCaption": "S&P 500 Projections",
+          "chartImage": "",
+          "annotations": [],
+          "secondaryCharts": [],
+          "overviewHtml": "<p>Summarize the recent market structure, consolidation range, and macro catalyst for this asset.</p>",
+          "baseCaseHtml": "<p>Describe the primary Base Case price path, volume profile confirmation, and target level.</p>",
+          "altCase1Html": "<p>Describe the Alternative Case invalidation trigger and downside/upside level.</p>",
+          "altCase2Html": ""
+        }
+      ],
+      "charts": [],
+      "newsItems": [],
+      "updatedAt": "2026-12-28T16:39:44.580Z"
+    },
     {
       "id": "issue_sep_2026",
       "title": "Rate Hike Surprise",
