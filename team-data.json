@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T16:40:10.881Z",
-  "syncedBy": "Analyst",
+  "syncedAt": "2026-12-28T16:39:05.578Z",
+  "syncedBy": "Anal yeast",
   "activeIssueId": "issue_my7i5z2b_8w05t",
   "branding": {
     "researchGroup": "Jayabaya Research Group",
@@ -86,7 +86,7 @@
       ],
       "charts": [],
       "newsItems": [],
-      "updatedAt": "2026-12-28T16:39:44.580Z"
+      "updatedAt": "2026-12-28T16:39:01.550Z"
     },
     {
       "id": "issue_sep_2026",
@@ -428,7 +428,9 @@
                 "2-Sep"
               ]
             }
-          ]
+          ],
+          "descriptionHtml": "<p>Table 2.1 presents US Macroeconomics Data across <strong>Economic growth</strong>, <strong>Inflation</strong>, <strong>Jobs market</strong>, pointing to <strong>softening momentum</strong>, with multiple prints falling below market expectations. Out of 13 forecasted releases, <strong>4 beat</strong>, <strong>5 missed</strong>, and <strong>4 came in line</strong> with consensus.</p><p>Notable readings include Manufacturing PMIS (54.6 vs. 55.2 forecast), Services PMIS (55.4 vs. 54.1 forecast), Retail Sales MoM (-0.60% vs. 0.10% forecast). Collectively, the dataset underscores the balance of risks shaping near-term monetary policy and asset pricing.</p>",
+          "includeDescription": true
         },
         {
           "id": "ch_gdp_bar",
